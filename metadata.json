@@ -1,0 +1,6 @@
+{
+  "name": "StepInn Footwear",
+  "description": "Premium footwear showroom showcase website for StepInn Footwear, Udaipur. Discover our curated collections and visit our Bapu Bazar store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
